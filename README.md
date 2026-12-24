@@ -21,3 +21,5 @@ Keep test subjects untouched until final evaluation. Fit learned preprocessing a
 `read_manifest(path)` validates the lists and runs. `load_run(root, subject, run)` returns `(raw, path)` as an MNE Raw object with annotations; close the raw when finished. For these runs T1 is left-fist imagery, T2 is right-fist imagery and T0 is rest. Epoching, filtering, artifact handling and classification are not performed here.
 
 Syntax and split integrity were checked locally. With MNE 1.13.2, S001R04 loaded (64 channels, 160 Hz, 20,000 samples, T0/T1/T2). A synthetic audit logged missing files and an invalid EDF. The full-cohort audit remains pending; this is not a complete data quality assessment.
+
+A partial audit while the download was in progress passed all runs for S001-S004 and runs 4 and 8 for S005. The other files were not yet available at audit time; rerun the audit after downloading.
