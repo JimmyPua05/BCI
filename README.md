@@ -22,4 +22,4 @@ Keep test subjects untouched until final evaluation. Fit learned preprocessing a
 
 Syntax and split integrity were checked locally. With MNE 1.13.2, S001R04 loaded (64 channels, 160 Hz, 20,000 samples, T0/T1/T2). A synthetic audit logged missing files and an invalid EDF. The full-cohort audit remains pending; this is not a complete data quality assessment.
 
-A partial audit while the download was in progress passed all runs for S001-S004 and runs 4 and 8 for S005. The other files were not yet available at audit time; rerun the audit after downloading.
+A local audit of all 30 EDF files for the 10-subject split (S001-S010, runs 4, 8, and 12) returned 30 ok and 0 errors. The 50-subject cohort has not been fully downloaded or audited.
